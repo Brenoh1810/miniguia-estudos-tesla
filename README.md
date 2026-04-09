@@ -50,4 +50,4 @@ Abaixo, apresento como os prompts foram refinados para extrair informações pro
 > 💡 *"Explique para um estudante de programação a lógica por trás do barco controlado por rádio de 1898."*
 
 ## 🚀 Como Visualizar
-Você pode acessar o caderno completo com as notas e o guia de áudio gerado diretamente no meu NotebookLM.
+Você pode acessar o caderno completo com as notas e o guia de áudio gerado diretamente no meu NotebookLM[https://notebooklm.google.com/notebook/6eac16d9-3945-465c-826f-edaf3bd7d6c1].
